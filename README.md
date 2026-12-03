@@ -120,12 +120,16 @@ High- and medium-priority items come to roughly 0.1% of all transactions, a list
 
 ## The dashboard
 
-Five tabs, all filtered by entity: **Overview** (weekly cash in/out, balance, the average month), **Cash drivers**
-(monthly breakdown, opening-to-closing waterfall, day-of-month heatmap, the netting what-if), **Forecast** (6-month
-forecast with ranges, next-4-weeks table and drivers, the backtest against actuals, model comparison), **Unusual
-activity** (filterable review queue with CSV export, weeks that broke the pattern) and **Data & method**. A toggle
-hides payer/payee text for screenshots. Chart colours come from a colour-blind-checked palette, and every chart
-has a table view.
+Five pages in a sidebar menu, with one filter bar on top (entity, month range, CSV export of what's on screen):
+**Overview** (KPI cards with month-over-month change and trend lines, weekly cash in/out, balance, the average
+month, month-by-month table), **Cash drivers** (monthly breakdown, opening-to-closing waterfall, day-of-month heatmap,
+the netting what-if), **Forecast** (6-month forecast with ranges, next-4-weeks table and drivers, the backtest
+against actuals, model comparison), **Unusual activity** (filterable review queue, weeks that broke the pattern) and
+**Data & method**. A toggle hides payer/payee text for screenshots. Chart colours come from a colour-blind-checked
+palette, and every chart has a table view.
+
+The layout borrows ideas from commercial cash-flow dashboards, but only shows what bank postings can support: there
+are no invoice due dates or statuses in the data, so it forecasts payments instead of listing scheduled ones.
 
 ## Run it
 
