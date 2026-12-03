@@ -1,0 +1,12 @@
+# The competition dataset belongs to the organisers: never commit it or anything derived row-by-row from it.
+data/
+outputs/
+
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+
+# Personal notes
+CAREER_NOTES.md
