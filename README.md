@@ -6,10 +6,24 @@ forecast tested against what actually happened, and a prioritised review queue o
 The problem comes from **UM Datathon 2025** (problem statement by AstraZeneca, Dec 2025). I took part in the
 competition; this repository is a full rebuild of the solution, done after the event.
 
-> **About the data.** The dataset belongs to the organisers and is not included, and this README deliberately
-> reports no company financial figures: accuracy is shown relative to a baseline, and findings are described
-> qualitatively. To reproduce the results, put the workbook at `data/raw/datathon_dataset.xlsx`; the dashboard then
-> computes every figure locally.
+> **About the data.** The dataset belongs to the organisers and is not included. The written results below show
+> accuracy relative to a baseline and describe findings qualitatively; the screenshots show the dashboard running on
+> the competition's masked dataset, with payer and payee names hidden. To reproduce the results, put the workbook at
+> `data/raw/datathon_dataset.xlsx`; the dashboard then computes every figure locally.
+
+## Dashboard preview
+
+**Overview**: this month's cash in and out with the change from last month, and every week's cash in, cash out and net.
+
+![Overview page: KPI cards with month-over-month change and a weekly cash in/out chart](docs/images/overview.png)
+
+**Forecast**: the next 6 months of week-end cash, with a likely range and the chance of going below zero.
+
+![Forecast page: actual week-end cash followed by a 6-month forecast with a P10–P90 range](docs/images/forecast.png)
+
+**Unusual activity**: a prioritised review queue with the reason each transaction was flagged.
+
+![Unusual activity page: priority counts and a table of flagged transactions with reasons](docs/images/unusual_activity.png)
 
 ## The problem
 
